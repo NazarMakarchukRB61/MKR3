@@ -1,4 +1,7 @@
 # Модульна контрольна робота
+
+Виконав: студент групи РБ-61, Макарчук Назар Олексійович
+
 **Завдання №1**
 
 Програма спочатку замінює кожен елемент масиву на 0 або 1, залежно від умови b[i][j] > i+j. Потім другий цикл підраховує кількість ненульових елементів.
@@ -185,6 +188,9 @@ float - використовується для дійсних чисел, зо�
 
 Умова: Написати програму, яка знаходить добуток першого і останнього елементів у динамічному одновимірному масиві. 
 Тип елементів — double. Розмір та значення задаються з клавіатури.
+
+Програма: https://github.com/NazarMakarchukRB61/MKR3/blob/main/Task10.c
+
 Результат роботи:
 <img width="430" height="205" alt="image" src="https://github.com/user-attachments/assets/ccb7db29-c3d4-40a1-a974-6603a0f6822b" />
 
@@ -192,3 +198,28 @@ float - використовується для дійсних чисел, зо�
 
 Умова: Написати програму, яка отримує довжини трьох відрізків x, y, z типу unsigned int і визначає, чи можна утворити з них трикутник. 
 Якщо можна — вивести 1, інакше — 0.
+
+Програма: https://github.com/NazarMakarchukRB61/MKR3/blob/main/Task11.c
+
+Трикутник вивести не можна:
+
+<img width="477" height="113" alt="image" src="https://github.com/user-attachments/assets/e378627a-0963-4649-a69a-271cefd5b115" />
+
+
+Трикутник вивести можна:
+
+<img width="417" height="90" alt="image" src="https://github.com/user-attachments/assets/e53b04c8-f5fd-4739-8d5e-cc60efbce338" />
+
+
+**Завдання №12**
+
+Умова: Написати функцію, яка отримує аргумент x типу double і повертає значення залежно від його величини.
+
+Програма: https://github.com/NazarMakarchukRB61/MKR3/blob/main/Task12.c
+
+
+<img width="428" height="91" alt="image" src="https://github.com/user-attachments/assets/c5ba0066-c2f7-4fca-add0-f5a32b23548a" />
+
+<img width="417" height="88" alt="image" src="https://github.com/user-attachments/assets/73bb1c3d-a079-4aeb-91d9-89275f256275" />
+
+<img width="418" height="93" alt="image" src="https://github.com/user-attachments/assets/3f61c5ef-b977-4709-ac1b-b7a37de7d29f" />
